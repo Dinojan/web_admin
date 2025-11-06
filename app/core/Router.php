@@ -33,10 +33,10 @@ class Router {
 
         $this->params = $url ? array_values($url) : [];
 
-        if ($this->method != 'login' && method_exists($this->controller, 'isLoggedIn') && !$this->controller->isLoggedIn()) {
-            $this->redirect('auth/login');
-            return;
-        }
+        // if ($this->method != 'login' && method_exists($this->controller, 'isLoggedIn') && !$this->controller->isLoggedIn()) {
+        //     $this->redirect('auth/login');
+        //     return;
+        // }
 
         call_user_func_array([$this->controller, $this->method], $this->params);
     }
