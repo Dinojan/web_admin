@@ -1,0 +1,19 @@
+# for create folder stucture
+php src/setup_structure.php
+# create database
+php create.php db example_db
+#create model 
+php create.php model User
+#create controller
+php create.php controller User
+#create route
+php create.php route User
+#create view
+php create.php view dashboard/settings
+#create db table
+php create.php table users
+#create migration
+php migrate.php
+#create seed
+php create.php seed users
+
